@@ -24,7 +24,7 @@ library(rpart.plot)
 
 
 
-train_data <- read.csv("C:/Users/user/Downloads/단순회귀분석_데이터셋/01.simple_train_data.csv")
+train_data <- read.csv("C:/Users/user/Downloads/회귀분석_데이터셋/01.simple_train_data.csv")
 
 ggplot(train_data, aes(x= thigh, y= upper_arm))+
   geom_point(alpha =0.7)+
@@ -38,7 +38,7 @@ summary(model)
 
 residuals(model)
 
-train_data <- read.csv("C:/Users/USER/Downloads/단순회귀분석_데이터셋/01.simple_train_2.csv")
+train_data <- read.csv("C:/Users/USER/Downloads/회귀분석_데이터셋/01.simple_train_2.csv")
 
 ggplot(train_data, aes(x= thigh, y= upper_arm))+
   geom_point(alpha =0.7)+
@@ -83,8 +83,8 @@ result_pearson$r
 
 
 
-train_data <- read.csv("C:/Users/USER/Downloads/단순회귀분석_데이터셋/01.simple_train_data.csv")
-test_data <- read.csv("C:/Users/USER/Downloads/단순회귀분석_데이터셋/01.simple_test_data.csv")
+train_data <- read.csv("C:/Users/USER/Downloads/회귀분석_데이터셋/01.simple_train_data.csv")
+test_data <- read.csv("C:/Users/USER/Downloads/회귀분석_데이터셋/01.simple_test_data.csv")
 
 model <- lm(upper_arm ~ thigh, data = train_data)
 summary(model)
@@ -104,7 +104,7 @@ print(paste("RMSE:",round(rmse,3)))
 
 
 
-df <- read.csv("C:/Users/USER/Downloads/02.다중회귀분석_실습/02.diabetes.csv"
+df <- read.csv("C:/Users/USER/Downloads/02.회귀분석_실습/02.diabetes.csv"
                ,header = TRUE, stringsAsFactors = TRUE)
 skim(df)
 
@@ -248,7 +248,7 @@ saveRDS(result2, "regression_model.rds")
 
 loaded_model <- readRDS("regression_model.rds")
 
-   new_data <- read.csv("C:/Users/USER/Downloads/02.다중회귀분석_실습/02.diabetes_test.csv")
+   new_data <- read.csv("C:/Users/USER/Downloads/02.회귀분석_실습/02.diabetes_test.csv")
 
    predicted <- predict(loaded_model , newdata = new_data)
    head(predicted)
@@ -296,7 +296,7 @@ install.packages("skimr")
 library(rstatix)
 library(skimr)
 
-df <- read.csv("C:/Users/user/Downloads/02.다중회귀분석_실습/02.diabetes.csv"
+df <- read.csv("C:/Users/user/Downloads/02.회귀분석_실습/02.diabetes.csv"
                ,header = TRUE, stringsAsFactors = TRUE)
 skim(df)
 
@@ -328,7 +328,7 @@ saveRDS(result, "regression_model.rds")
 
 loaded_model <- readRDS("regression_model.rds")
 
-new_data <- read.csv("C:/Users/USER/Desktop/02.다중회귀분석_실습/02.diabetes_test.csv")
+new_data <- read.csv("C:/Users/USER/Desktop/02.회귀분석_실습/02.diabetes_test.csv")
 
 predicted <- predict(loaded_model , newdata = new_data)
 head(predicted)
@@ -618,7 +618,7 @@ library(rpart)
 library(rpart.plot)
 library(skimr)
 
-df = read.csv("C:/Users/user/Downloads/의사결정나무/2class.csv")
+df = read.csv("C:/Users/user/Downloads/tree/2class.csv")
 skim(df)
 
 df$class <- as.factor(df$class)
